@@ -17,6 +17,7 @@ _Currently this command is availiable in all client states, but in next releases
 If message has more than one argument then response looks like this:
 * SET_NAME_MESSAGE_ID - caption
 * "Wrong number of arguments." - only element in data.
+
 Else:
 * SET_NAME_MESSAGE_ID - caption
 * "Name was set." - only element in data.

@@ -6,8 +6,8 @@ To see when and what messages are availiable go to [[ClientStates]]
 
 | Caption pseudo name        | identificator(int)| Request from client | Response from server|
 | -------------              |:-------------:    | -----:              | -----:              |
-|SetName|10|To set name|About result|
-|GamesList|20|To get unstarted games|List of games with game params|
+|[[SetName]]|10|To set name|About result|
+|[[GamesList]]|20|To get unstarted games|List of games with game params|
 |GameMapsList|30|To get list of availiable maps|List of availiable maps|
 |CreateGame|40|To create game|About result|
 |JoinGame|50|To join game|About result|
